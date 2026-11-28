@@ -39,6 +39,7 @@ def process_order(price, order):
     try:
         if total < price:
             raise coffeedata.Money_Error("Insufficient Money Provided! Please try again")
+
 #    global declaration for passing 
         global BALANCE
         global RESOURCES
@@ -46,7 +47,7 @@ def process_order(price, order):
         change = total - price
         print(f"your order is being processed \nCoffee price is ${price}\nhere's your change $ {change}") # order processing and left over change reversal
         order_status = resources_processing(order) # resources processing
-        return order_status, BALANCE
+        return order_status
     except coffeedata.Money_Error as e:
         print(e)
 
@@ -61,8 +62,8 @@ while STOCK == True:
             STOCK = False
             print(report)
         else:
-            final, balance = process_order(MENU[user_input]["price"], MENU[user_input]) # ACCESSING ORDER PRICE PASSING TO ORDER PROCESSING LOGIC
+            final = process_order(MENU[user_input]["price"], MENU[user_input]) # ACCESSING ORDER PRICE PASSING TO ORDER PROCESSING LOGIC
             print(final)
-            print(balance)
+           # print(balance) - inital balance call to check the amount being added correctly to the variable
     except coffeedata.Incorrect_order as e:
                 print(e)
