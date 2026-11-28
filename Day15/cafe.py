@@ -1,6 +1,4 @@
 import coffeedata
-import random
-import math
 MENU = coffeedata.CM_data # coffee menu
 RESOURCES = coffeedata.CM_data["report"] # default value for resources
 BALANCE = coffeedata.CM_data["report"]["money"] # coin values, in float (0.01, 0.05, 0.10, 0.25)
