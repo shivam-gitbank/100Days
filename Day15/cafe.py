@@ -30,16 +30,16 @@ def resources_processing(order):
 # Money and order processing
 def process_order(price, order):
     # money def and calc
-    Quarter = math.floor(int(input("Enter the number of Quarters ")) * coffeedata.coin_data["Quarter"])
-    Dime = math.floor(int(input("Enter the number of Dime ")) * coffeedata.coin_data["Dime"])
-    Nickel = math.floor(int(input("Enter the number of Nickel ")) * coffeedata.coin_data["Nickel"])
-    Penny = math.floor(int(input("Enter the number of Penny ")) * coffeedata.coin_data["Penny"])
-    total = (Quarter + Dime + Nickel + Penny) # total
+    Quarter =int(input("Enter the number of Quarters ")) * coffeedata.coin_data["Quarter"]
+    Dime = int(input("Enter the number of Dime ")) * coffeedata.coin_data["Dime"]
+    Nickel = int(input("Enter the number of Nickel ")) * coffeedata.coin_data["Nickel"]
+    Penny = int(input("Enter the number of Penny ")) * coffeedata.coin_data["Penny"]
+    total = int(Quarter + Dime + Nickel + Penny)# total
+    print(total)
     # exception for price
     try:
         if total < price:
             raise coffeedata.Money_Error("Insufficient Money Provided! Please try again")
-
 #    global declaration for passing 
         global BALANCE
         global RESOURCES
