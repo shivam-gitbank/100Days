@@ -56,7 +56,7 @@ while STOCK == True:
         user_input = input("Please enter your choice of coffee \n 'Espresso', 'Latte', 'Cappuccino' ")
         if user_input not in (MENU.keys()):
             raise coffeedata.Incorrect_order("Oops! Incorrect Order, please try again.") 
-        elif user_input == MENU["report"]: # report logic
+        elif user_input == "report": # report logic
             report = MENU[user_input]
             STOCK = False
             print(report)
