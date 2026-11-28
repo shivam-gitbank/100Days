@@ -61,6 +61,9 @@ while STOCK == True:
             print(report)
         else:
             final = process_order(MENU[user_input]["price"], MENU[user_input]) # ACCESSING ORDER PRICE PASSING TO ORDER PROCESSING LOGIC
+            if final == None:
+                 STOCK = False
+                 exit
             print(final)
            # print(balance) - inital balance call to check the amount being added correctly to the variable
     except coffeedata.Incorrect_order as e:
