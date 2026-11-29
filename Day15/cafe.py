@@ -59,8 +59,9 @@ while STOCK == True:
         if user_input not in (MENU.keys()):
             raise coffeedata.Incorrect_order("Oops! Incorrect Order, please try again.") 
         elif user_input == "report": # report logic
-            report = MENU[user_input]
+            report = RESOURCES
             STOCK = False
+            RESOURCES["money"] = BALANCE # updating money balance in resource dictonary
             print(report)
         elif user_input == "Balance":
              print(f"Total Balance in machine {BALANCE}")
