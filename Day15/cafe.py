@@ -33,7 +33,6 @@ def process_order(price, order):
     Nickel = int(input("Enter the number of Nickel ")) * coffeedata.coin_data["Nickel"]
     Penny = int(input("Enter the number of Penny ")) * coffeedata.coin_data["Penny"]
     total = int(Quarter + Dime + Nickel + Penny)# total
-    print(total)
     # exception for price
     try:
         if total < price:
@@ -42,9 +41,12 @@ def process_order(price, order):
         global BALANCE
         global RESOURCES
         BALANCE += price # machine earnings from coffee
-        change = total - price
-        print(f"your order is being processed \nCoffee price is ${price}\nhere's your change $ {change}") # order processing and left over change reversal
+        change = total - price # order processing and left over change reversal
         order_status = resources_processing(order) # resources processing --- logic to return all the money if resource insufficient 
+        if order_status == None: # in case processing fails 
+             BALANCE -= price
+             print(f"Order processing failed, please keep your balance {total}")
+        print(f"your order is being processed \nCoffee price is ${price}\nhere's your change $ {change}")
         return order_status
     except coffeedata.Money_Error as e:
         print(e)
