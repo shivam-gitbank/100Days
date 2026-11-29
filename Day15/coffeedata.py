@@ -24,7 +24,9 @@ CM_data = {
 "report" :{"milk": 1000,
 "water": 2000,
 "coffee": 300 ,
-"money": 0.00,}
+"money": 0.00,},
+
+"Balance": 0 #to accomodate balance input in coffee machine
 }
 
 coin_data = {"Penny": 0.01, "Nickel": 0.05, "Dime" : 0.10, "Quarter": 0.25}
