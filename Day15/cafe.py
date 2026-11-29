@@ -62,6 +62,8 @@ while STOCK == True:
             report = MENU[user_input]
             STOCK = False
             print(report)
+        elif user_input == "Balance":
+             print(f"Total Balance in machine {BALANCE}")
         else: # none type fix for exception returns
             final = process_order(MENU[user_input]["price"], MENU[user_input]) # ACCESSING ORDER PRICE PASSING TO ORDER PROCESSING LOGIC
             if final == None:
