@@ -46,7 +46,8 @@ def process_order(price, order):
         if order_status == None: # in case processing fails 
              BALANCE -= price
              print(f"Order processing failed, please keep your balance {total}")
-        print(f"your order is being processed \nCoffee price is ${price}\nhere's your change $ {change}")
+        else:
+             print(f"your order is being processed \nCoffee price is ${price}\nhere's your change $ {change}")
         return order_status
     except coffeedata.Money_Error as e:
         print(e)
