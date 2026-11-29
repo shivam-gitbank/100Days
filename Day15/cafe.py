@@ -45,7 +45,7 @@ def process_order(price, order):
         order_status = resources_processing(order) # resources processing --- logic to return all the money if resource insufficient 
         if order_status == None: # in case processing fails 
              BALANCE -= price
-             print(f"Order processing failed, please keep your balance {total}")
+             print(f"Order processing failed, please keep your balance $ {total}")
         else:
              print(f"your order is being processed \nCoffee price is ${price}\nhere's your change $ {change}")
         return order_status
