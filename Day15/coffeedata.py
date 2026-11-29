@@ -21,9 +21,9 @@ CM_data = {
 "price": 3.00
 },
 
-"report" :{"milk": 200,
-"water": 300,
-"coffee": 100 ,
+"report" :{"milk": 1000,
+"water": 2000,
+"coffee": 300 ,
 "money": 0.00,}
 }
 
