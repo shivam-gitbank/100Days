@@ -11,7 +11,9 @@ order_details = coffee_menu.find_drink(order) # variable can be accessed via . n
 
 money.make_payment(order_details.cost) # payment made
 
-
+#pending tasks - coffee maker logic implementation
+# report implementaiton for money and coffee resources
+# making the code repeateable till resources are depleted(while loop)
 
 
 
