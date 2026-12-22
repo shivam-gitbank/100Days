@@ -2,12 +2,13 @@ from menu import Menu
 from coffee_maker import CoffeeMaker
 from money_machine import MoneyMachine
 
-coffee_menu = Menu()
+coffee_menu = Menu() # instance from class - coffee_menu is object inheriting class Menu
 maker = CoffeeMaker()
 money = MoneyMachine()
 
-order= input(f"Coffee choice {str(coffee_menu.get_items()).replace("/", " , ")}")
-
+order = input(f"Coffee choice --> {str(coffee_menu.get_items()).replace("/", " , ")}")
+order_details = coffee_menu.find_drink(order)
+print(order_details)
 
 
 
