@@ -9,7 +9,7 @@ money = MoneyMachine()
 order = input(f"Coffee choice --> {str(coffee_menu.get_items()).replace("/", " , ")}")
 order_details = coffee_menu.find_drink(order) # variable can be accessed via . notation
 
-received = money.process_coins()
+money.make_payment(order_details.cost)
 
 
 
