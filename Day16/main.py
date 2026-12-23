@@ -6,7 +6,7 @@ coffee_menu = Menu() # instance from class - coffee_menu is object inheriting cl
 maker = CoffeeMaker()
 money = MoneyMachine()
 
-order = input(f"Coffee choice --> {str(coffee_menu.get_items()).replace("/", " , ")}")
+order = input(f"Coffee choice --> {str(coffee_menu.get_items()).strip("/").replace("/", " , ")} ")
 order_details = coffee_menu.find_drink(order) # variable can be accessed via . notation
 
 money.make_payment(order_details.cost) # payment made
