@@ -10,6 +10,8 @@ order = input(f"Coffee choice --> {str(coffee_menu.get_items()).strip("/").repla
 order_details = coffee_menu.find_drink(order) # variable can be accessed via . notation
 
 money.make_payment(order_details.cost) # payment made
+can_make = maker.is_resource_sufficient(order_details)
+print(can_make)
 
 #pending tasks - coffee maker logic implementation
 # report implementaiton for money and coffee resources
