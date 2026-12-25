@@ -11,8 +11,8 @@ can_make = True                             # default value
 while can_make == True:
     order = input(f"Coffee choice --> {str(coffee_menu.get_items()).strip("/").replace("/", " , ")} ").lower()
     if order == "report":                                           # report printing logic
-        maker.report()
-        money.report()
+        maker.report()                                              # resources report
+        money.report()                                              # money report (cash collected )
     else:                                                           # coffee maker logic
         order_details = coffee_menu.find_drink(order)               # variable can be accessed via . notation
         can_make = maker.is_resource_sufficient(order_details)      # checking resouces before processing order 
