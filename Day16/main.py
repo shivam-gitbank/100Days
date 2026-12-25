@@ -5,15 +5,15 @@ from money_machine import MoneyMachine
 coffee_menu = Menu() # instance from class - coffee_menu is object inheriting class Menu
 maker = CoffeeMaker()
 money = MoneyMachine()
-order = input(f"Coffee choice --> {str(coffee_menu.get_items()).strip("/").replace("/", " , ")} ")
 can_make = True
 
 while can_make == True:
+    order = input(f"Coffee choice --> {str(coffee_menu.get_items()).strip("/").replace("/", " , ")} ")
     order_details = coffee_menu.find_drink(order) # variable can be accessed via . notation
+    can_make = maker.is_resource_sufficient(order_details)
     money.make_payment(order_details.cost) # payment made
     maker.make_coffee(order_details)
-    can_make = maker.is_resource_sufficient(order_details)
-    
+
 
 
 #pending tasks - coffee maker logic implementation
