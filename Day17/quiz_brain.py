@@ -7,14 +7,15 @@ class brain:
         self.score = 0
     
     # HELPER FUNCTION FOR BOOL CONVERSION AND COMPARISON 
-    def check_answer(user, answer):
+    def check_answer(self, user):
         #turning str to bool value
         if user == "True":
             user_bool == True
         else:
             user_bool == False
+
         # bool to bool comparison 
-        if user_bool == answer:
+        if user_bool == self.answer:
             return True
         else:
             return False
@@ -27,7 +28,7 @@ class brain:
         user_ans = input("State your answer True or False --> ") # state for user answer
 
         # calling check answer to handle comparision for bool vs string
-        if check_answer(user_ans, self.answer) == True:
+        if check_answer(user_ans) == True:
             self.score += 1
             print("correct answer !")
         else:
