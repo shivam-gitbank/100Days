@@ -1,6 +1,6 @@
 from question_model import questions
 from data import question_data
-from quiz_brain import Brain
+from quiz_brain import brain
 
 question_bank = [] # empty list to be used as current instance question bank 
 for i in question_data:
@@ -10,4 +10,5 @@ for i in question_data:
 game_on = True
 while game_on == True:
     for i in question_bank:
-        play = Brain(i.question, i.answer)
+        quiz = brain(i.question, i.answer)
+        quiz.ask_question()
