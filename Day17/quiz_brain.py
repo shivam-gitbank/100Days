@@ -1,11 +1,10 @@
 class brain:
 
-   
     # init def for creating question, answer and score variables
     def __init__(self, question_bank, is_on):
         self.score = 0
         for i in question_bank:
-              state = self.ask_question(i.question, i.answer, is_on)
+              state = self.ask_question(i.question, i.answer, is_on) # when calling inside user self. notation for methods
               if state == False:
                 break
 
@@ -25,7 +24,7 @@ class brain:
             is_on = False
             print(f"incorrect answer - your score is {self.score}") # passing in score when failed 
             return is_on
-            
+
     # Helper function for bool check 
     def check_answer(self, user, answer):
         #turning str to bool value
