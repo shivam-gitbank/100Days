@@ -1,4 +1,4 @@
-class Brain:
+class brain:
     
     # init def for creating question, answer and score variables
     def _init__(self, question, answer):
