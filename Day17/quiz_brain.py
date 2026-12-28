@@ -9,13 +9,13 @@ class brain:
             return False
     
     # ask question menu
-    def ask_question(question, is_on):
+    def ask_question(self, question, answer, is_on):
         print("Here's your question \n")
-        print(f"{self.question}")
+        print(question)
         user_ans = input("State your answer True or False --> ") # state for user answer
 
         # calling check answer to handle comparision for bool vs string
-        if self.check_answer(user_ans, self.answer) == True:
+        if self.check_answer(user_ans, answer) == True:
             self.score += 1
             is_on = True
             print(f"correct answer ! current score {self.score}")
@@ -29,7 +29,7 @@ class brain:
     def __init__(self, question_bank, is_on):
         self.score = 0
         for i in question_bank:
-              ask_question(i.question, is_on)
+              self.ask_question(i.question, i.answer, is_on)
 
         
 
