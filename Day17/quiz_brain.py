@@ -7,17 +7,30 @@ class brain:
         self.score = 0
     
     #ask question and update score
-    def ask_question(self):
+    def ask_question(self, is_on):
         print("Here's your question \n")
         print(f"{self.question}")
         user_ans = input("State your answer True or False --> ") # state for user answer
-        
-        if user_ans == "True" and self.answer == True:
+
+        # calling check answer to handle comparision for bool vs string
+        if check_answer(user_ans, self.answer) == True:
             self.score += 1
-            print("Thats correct! ")
-        elif user_ans == "False" and self.answer == False:
-            self.score += 1
-            print("That's correct! ")
+            print("correct answer !")
         else:
-            print("Incorrect Answer!, GAME OVER !!!")
-            print(f"your curret score is {self.score}")
+            is_on = False
+            print("incorrect answer")
+        return is_on
+        
+    # helper function for bool replacement
+    def check_answer(user, answer):
+        #turning str to bool value
+        if user == "True":
+            user_bool == True
+        else:
+            user_bool == False
+        # bool to bool comparison 
+        if user_bool == answer:
+            return True
+        else:
+            return False
+        
