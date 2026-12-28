@@ -26,9 +26,10 @@ class brain:
         if result == True:
             self.score += 1
             print("correct answer !")
+            return is_on
         else:
             is_on = False
             print("incorrect answer")
-        return is_on
+            return is_on
         
     
