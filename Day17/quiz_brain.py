@@ -1,11 +1,5 @@
 class brain:
-    
-    # init def for creating question, answer and score variables
-    def __init__(self, question, answer):
-        self.question = question
-        self.answer = answer
-        self.score = 0
-    
+
     # HELPER FUNCTION FOR BOOL CONVERSION AND COMPARISON 
     def check_answer(self, user, answer):
         #turning str to bool value
@@ -13,9 +7,9 @@ class brain:
             return True
         else:
             return False
-        
-    #ask question and update score
-    def ask_question(self, is_on):
+    
+    # ask question menu
+    def ask_question(question, is_on):
         print("Here's your question \n")
         print(f"{self.question}")
         user_ans = input("State your answer True or False --> ") # state for user answer
@@ -30,5 +24,15 @@ class brain:
             is_on = False
             print(f"incorrect answer - your score is {self.score}") # passing in score when failed 
             return is_on
+    
+    # init def for creating question, answer and score variables
+    def __init__(self, question_bank, is_on):
+        self.score = 0
+        for i in question_bank:
+              ask_question(i.question, is_on)
+
         
+
+    #ask question and update score
+
     

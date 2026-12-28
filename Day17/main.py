@@ -9,9 +9,8 @@ for i in question_data:
   
 # GAME ON and SCORE CALC
 game_on = True
+game_score = 0
 while game_on == True:
-    for i in question_bank:
-        quiz = brain(i.question, i.answer)
-        game_on = quiz.ask_question(game_on)
-        if game_on == False:
-            break
+    game_on = brain(question_bank, is_on)
+    if game_on == False:
+        break
