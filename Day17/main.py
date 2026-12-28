@@ -9,7 +9,6 @@ for i in question_data:
   
 # GAME ON and SCORE CALC
 game_on = True
-game_score = 0
 while game_on == True:
     game_on = brain(question_bank, game_on)
     if game_on == False:
