@@ -29,7 +29,9 @@ class brain:
     def __init__(self, question_bank, is_on):
         self.score = 0
         for i in question_bank:
-              self.ask_question(i.question, i.answer, is_on)
+              state = self.ask_question(i.question, i.answer, is_on)
+              if state == False:
+                break
 
         
 
