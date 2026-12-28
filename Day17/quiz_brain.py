@@ -12,7 +12,6 @@ class brain:
         if user == answer:
             return True
         else:
-            user_bool = False
             return False
         
     #ask question and update score
@@ -20,16 +19,16 @@ class brain:
         print("Here's your question \n")
         print(f"{self.question}")
         user_ans = input("State your answer True or False --> ") # state for user answer
-        result = self.check_answer(user_ans, self.answer)
 
         # calling check answer to handle comparision for bool vs string
-        if result == True:
+        if self.check_answer(user_ans, self.answer) == True:
             self.score += 1
-            print("correct answer !")
+            is_on = True
+            print(f"correct answer ! current score {self.score}")
             return is_on
         else:
             is_on = False
-            print("incorrect answer")
+            print(f"incorrect answer - your score is {self.score}") # passing in score when failed 
             return is_on
         
     

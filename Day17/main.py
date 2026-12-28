@@ -12,3 +12,5 @@ while game_on == True:
     for i in question_bank:
         quiz = brain(i.question, i.answer)
         game_on = quiz.ask_question(game_on)
+        if game_on == False:
+            break
