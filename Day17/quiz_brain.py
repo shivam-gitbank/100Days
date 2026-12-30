@@ -1,3 +1,4 @@
+#Brain class
 class brain:
 
     # init def for creating question, answer and score variables

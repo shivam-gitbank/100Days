@@ -31,6 +31,7 @@ CM_data = {
 
 coin_data = {"Penny": 0.01, "Nickel": 0.05, "Dime" : 0.10, "Quarter": 0.25}
 
+#exception class before day 18 - 
 class Incorrect_order(Exception):
     pass
 

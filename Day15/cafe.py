@@ -36,7 +36,7 @@ def process_order(price, order):
     # exception for price
     try:
         if total < price:
-            raise coffeedata.Money_Error("Insufficient Money Provided! Please try again")
+            raise coffeedata.Money_Error("Insufficient Money Provided! Please try again") # visited back exception handling 
 #    global declaration for passing 
         global BALANCE
         global RESOURCES
@@ -59,8 +59,9 @@ while STOCK == True:
         if user_input not in (MENU.keys()):
             raise coffeedata.Incorrect_order("Oops! Incorrect Order, please try again.") 
         elif user_input == "report": # report logic
-            report = RESOURCES
+            ESOURCES["money"] = BALANCE # updating money balance in resource dictonary
             STOCK = False
+            report = RESOURCES
             RESOURCES["money"] = BALANCE # updating money balance in resource dictonary
             print(report)
         elif user_input == "Balance":
