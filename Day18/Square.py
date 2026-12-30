@@ -6,10 +6,10 @@ screen = Screen()
 
 timmy.speed(1)
 timmy.shape("circle")
-timmy.forward(299)
-timmy.right(90)
-timmy.forward(299)
-timmy.right(90)
-timmy.forward(299)
-timmy.right(90)
-timmy.forward(299)
+
+#square logic in for loop
+for i in range(4):
+    timmy.forward(300)
+    timmy.right(90)
+   
+    
