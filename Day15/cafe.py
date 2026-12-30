@@ -36,7 +36,7 @@ def process_order(price, order):
     # exception for price
     try:
         if total < price:
-            raise coffeedata.Money_Error("Insufficient Money Provided! Please try again")
+            raise coffeedata.Money_Error("Insufficient Money Provided! Please try again") # visited back exception handling 
 #    global declaration for passing 
         global BALANCE
         global RESOURCES
