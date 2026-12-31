@@ -1,17 +1,13 @@
 from turtle import Turtle
 from turtle import Screen
+from dots import dots_pattern # helper function 
 
 ti = Turtle()
 ti.speed(1)
 
-def dots(turt):
-    turt.forward(5)
-    turt.penup() 
-    turt.forward(5)
-    turt.pendown()
-
+#loop for dots
 for i in range(20):
-    dots(ti)
+    dots_pattern(ti)
 
 
 
