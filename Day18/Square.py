@@ -1,11 +1,10 @@
 from turtle import Turtle, Screen
 
-timmy = Turtle()
+timmy = Turtle() #object
 screen = Screen()
 
-
-timmy.speed(1)
-timmy.shape("circle")
+timmy.speed(1) #speed
+timmy.shape("circle") #shape
 
 #square logic in for loop
 for i in range(4):
