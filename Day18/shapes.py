@@ -1,5 +1,6 @@
 from turtle import Turtle
 from turtle import Screen
+from shape_helper import sides                              # Helper function to calculate angle for turning
 
 tim = Turtle()
 side = 3
