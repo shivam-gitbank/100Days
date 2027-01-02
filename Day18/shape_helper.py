@@ -35,3 +35,5 @@ colour = [   # Greens
     "tan",
     "ivory",
 ]
+
+compass = [0, 90, 180, 270]
