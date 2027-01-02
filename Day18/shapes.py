@@ -5,7 +5,7 @@ import random                                         # Random to help with colo
 
 tim = Turtle()
 side = 3
-for _ in range(10): # jeep going till decagon
+for _ in range(7): # jeep going till decagon
     for i in range(int(side + _)):                      # Repeat till the side of shape reaches (inner loop for drawing)
         tim.forward(100)                                # Moving forward as per question requirement
         tim.right(sides(int(side + _)))                 # Call to the hH1 fuction
