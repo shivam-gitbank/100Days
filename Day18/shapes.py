@@ -8,8 +8,8 @@ def sides(angle):
 
 tim = Turtle()
 side = 3
-for i in range(10):
-    for _ in range(1):
-        tim.forward(100)
-        tim.right(sides(side))
-    side += i
+for _ in range(10):
+        for i in range(int(side + _)):
+            tim.forward(100)
+            tim.right(sides(int(side + _)))
+        
