@@ -4,4 +4,34 @@ def sides(angle):
     turn = circ/angle # 360 divided by sides 
     return turn
 
-colour = ["red", "darkred", "crimson", "firebrick", "indianred", "lightcoral", "salmon", "darksalmon", "lightsalmon", "pink", "lightpink", "hotpink", "deeppink", "mediumvioletred", "palevioletred"]
+colour = [   # Greens
+    "limegreen",
+    "forestgreen",
+    "mediumseagreen",
+    "springgreen",
+    "chartreuse",
+    "olivedrab",
+    # Yellows & Golds
+    "gold",
+    "yellow",
+    "khaki",
+    "palegoldenrod",
+    "lemonchiffon",
+    # Oranges & Peaches
+    "orange",
+    "darkorange",
+    "coral",
+    "peachpuff",
+    "sandybrown",
+    # Purples & Violets
+    "purple",
+    "blueviolet",
+    "mediumorchid",
+    "plum",
+    "lavender",
+    # Pinks & Warm Neutrals
+    "hotpink",
+    "deeppink",
+    "tan",
+    "ivory",
+]
